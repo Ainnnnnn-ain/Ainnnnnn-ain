@@ -23,10 +23,10 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://skillicons.dev/icons?i=figma,ps,ai,html,css,js,ts,threejs,git&theme=dark&perline=9"
+      srcset="https://skillicons.dev/icons?i=figma%2Cps%2Cai%2Chtml%2Ccss%2Cjs%2Cts%2Cthreejs%2Cgit&theme=dark&perline=9"
     />
     <img
-      src="https://skillicons.dev/icons?i=figma,ps,ai,html,css,js,ts,threejs,git&theme=light&perline=9"
+      src="https://skillicons.dev/icons?i=figma%2Cps%2Cai%2Chtml%2Ccss%2Cjs%2Cts%2Cthreejs%2Cgit&theme=light&perline=9"
       height="42"
       alt="Figma, Photoshop, Illustrator, HTML, CSS, JavaScript, TypeScript, Three.js, and Git"
     />
