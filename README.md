@@ -1,16 +1,44 @@
-# Hi, I'm Ain👋
+<h1 align="center">
+  Hi, I'm Ain 👋
+</h1>
 
-**AI Product Manager · Experience Designer · Smart Cockpit & Embodied AI Explorer**  
-Master's in Design Studies, Jiangnan University (Class of 2029) | Intern @ NIO Smart Cockpit & GTM | Ex-Intern @ CVTE (seewo)
+<p align="center">
+  <strong>AI Product &amp; Experience Design Learner · Interactive Prototype Explorer</strong>
+</p>
 
----
+<p align="center">
+  Learning to bridge design thinking, human-centered UX, and AI product workflows.<br />
+  Still iterating on my portfolio &amp; interactive experiments — keeping things quiet while polishing.
+</p>
 
-## 🌐 Portfolio Websites
+<p align="center">
+  <a href="https://github.com/Ainnnnnn-ain?tab=repositories">
+    <img src="https://img.shields.io/github/stars/Ainnnnnn-ain?label=Stars&style=flat-square&logo=github&color=4B5563" alt="GitHub stars" />
+  </a>
+  <img src="https://img.shields.io/badge/Portfolio-Iterating%20%E2%80%A6-6B7280?style=flat-square" alt="Portfolio Iterating" />
+  <img src="https://img.shields.io/badge/Focus-AI%20Product%20%26%20UX-4B5563?style=flat-square" alt="Focus AI Product and UX" />
+</p>
 
-- **Portfolio (New)**: https://ain-portfolio-omega.vercel.app
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://skillicons.dev/icons?i=figma,ps,ai,html,css,js,ts,threejs,git&theme=dark&perline=9"
+    />
+    <img
+      src="https://skillicons.dev/icons?i=figma,ps,ai,html,css,js,ts,threejs,git&theme=light&perline=9"
+      height="42"
+      alt="Figma, Photoshop, Illustrator, HTML, CSS, JavaScript, TypeScript, Three.js, and Git"
+    />
+  </picture>
+</p>
 
-===
+<h2 align="center">🐾 Contributions</h2>
 
-## 📫 Contact
-
-- **Email**: zxueying0519@163.com
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cat-contrib-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cat-contrib.svg" />
+    <img src="./assets/cat-contrib.svg" alt="Pixel-matrix cat leaping in, stretching slowly, and leaping out" />
+  </picture>
+</p>
