@@ -12,9 +12,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ainnnnnn-ain?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Ainnnnnn-ain?label=Stars&style=flat-square&logo=github&color=4B5563" alt="GitHub stars" />
-  </a>
   <img src="https://img.shields.io/badge/Portfolio-Iterating%20%E2%80%A6-6B7280?style=flat-square" alt="Portfolio Iterating" />
   <img src="https://img.shields.io/badge/Focus-AI%20Product%20%26%20UX-4B5563?style=flat-square" alt="Focus AI Product and UX" />
 </p>
