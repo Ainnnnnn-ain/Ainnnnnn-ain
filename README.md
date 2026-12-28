@@ -8,7 +8,7 @@
 
 <p align="center">
   Learning to bridge design thinking, human-centered UX, and AI product workflows.<br />
-  Still iterating on my portfolio &amp; .
+  Still iterating on my portfolio .
 </p>
 
 <p align="center">
