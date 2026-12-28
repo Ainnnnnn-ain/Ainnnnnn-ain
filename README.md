@@ -8,7 +8,6 @@ Master's in Design Studies, Jiangnan University (Class of 2029) | Intern @ NIO S
 ## 🌐 Portfolio Websites
 
 - **Portfolio (New)**: https://ain-portfolio-omega.vercel.app
-- **Portfolio (Previous / v1)**: https://ain-portfolio-6jf8.vercel.app/zh/
 
 ---
 
